@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+body {
+  background: #0f172a;
+  color: white;
+}
+
+.hero-glow {
+  position: fixed;
+  width: 500px;
+  height: 500px;
+  background: rgba(34, 211, 238, 0.15);
+  border-radius: 9999px;
+  filter: blur(120px);
+  top: -150px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: -1;
+}
